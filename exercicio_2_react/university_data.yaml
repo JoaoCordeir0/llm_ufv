@@ -1,0 +1,65 @@
+# University Department Data - 2024
+# This file contains structured information about university departments
+# including enrollment, budget, publications, and staff information
+
+ano: 2024
+
+departamentos:
+  Engenharia:
+    matriculas: 3520
+    orcamento: 850000
+    publicacoes: 45
+    docentes: 87
+    mestrandos: 245
+    doutorandos: 112
+    taxa_aprovacao: 0.89
+    area_pesquisa_principal: "Inteligência Artificial e Robótica"
+
+  Ciencias:
+    matriculas: 2890
+    orcamento: 620000
+    publicacoes: 38
+    docentes: 72
+    mestrandos: 198
+    doutorandos: 89
+    taxa_aprovacao: 0.92
+    area_pesquisa_principal: "Biotecnologia e Genética"
+
+  Artes:
+    matriculas: 1450
+    orcamento: 380000
+    publicacoes: 12
+    docentes: 45
+    mestrandos: 67
+    doutorandos: 23
+    taxa_aprovacao: 0.95
+    area_pesquisa_principal: "Arte Digital e Performance"
+
+  Medicina:
+    matriculas: 2150
+    orcamento: 1200000
+    publicacoes: 67
+    docentes: 95
+    mestrandos: 178
+    doutorandos: 134
+    taxa_aprovacao: 0.87
+    area_pesquisa_principal: "Oncologia e Imunologia"
+
+  Direito:
+    matriculas: 1980
+    orcamento: 420000
+    publicacoes: 28
+    docentes: 58
+    mestrandos: 143
+    doutorandos: 52
+    taxa_aprovacao: 0.91
+    area_pesquisa_principal: "Direito Digital e Tecnologia"
+
+estatisticas_gerais:
+  total_alunos: 11990
+  total_docentes: 357
+  total_orcamento: 3470000
+  total_publicacoes: 190
+  taxa_media_aprovacao: 0.91
+  bolsas_ativas: 1456
+  projetos_pesquisa: 234

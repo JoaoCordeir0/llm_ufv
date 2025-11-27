@@ -1,0 +1,28 @@
+[project]
+name = "rag-simples"
+version = "0.1.0"
+description = "Sistema RAG simples para estudantes"
+authors = [
+    {name = "UFV"}
+]
+readme = "README.md"
+requires-python = "^3.12"
+dependencies = [
+    "openai (>=2.8.1,<3.0.0)",
+    "chromadb (>=1.3.5,<2.0.0)",
+    "pypdf2 (>=3.0.1,<4.0.0)",
+    "pydantic (>=2.12.4,<3.0.0)",
+    "pydantic-settings (>=2.12.0,<3.0.0)",
+    "rich (>=14.2.0,<15.0.0)",
+    "typer (>=0.20.0,<0.21.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+reportlab = "^4.4.5"
+
